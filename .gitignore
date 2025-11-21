@@ -1,0 +1,54 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset and large data files
+data/
+*.csv
+*.tsv
+*.xlsx
+*.json
+
+# Model files
+*.pt
+*.bin
+*.h5
+*.pkl
+*.joblib
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+.settings/
+
+# Environment / configuration files
+.env
+*.env
+
+# Cached models or embeddings
+cache/
+transformers_cache/
+hf_cache/
+
+# Output folders
+outputs/
+models/
+results/
